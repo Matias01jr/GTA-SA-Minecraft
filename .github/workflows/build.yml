@@ -6,7 +6,7 @@ on:
 
 jobs:
   build-win32:
-    runs-on: windows-latest
+    runs-on: windows-2022
     steps:
       - name: Checkout repo y submódulos
         uses: actions/checkout@v4
